@@ -1,0 +1,75 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.log
+
+# ---- Virtual environments ----
+venv/
+env/
+.venv/
+ENV/
+venv.bak/
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- Project data ----
+known_faces/
+unknowns/
+encodings.pickle
+unknown_log.csv
+
+# ---- Images and Videos ----
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.mp4
+*.avi
+
+# ---- Backup / Temp ----
+*.bak
+*.tmp
+*.swp
+*.swo
+*.old
+*.orig
+
+# ---- Notebooks / Exports ----
+*.ipynb_checkpoints
+exports/
+outputs/
+
+# ---- System ----
+*.lock
+*.pid
+
+# ---- Secrets / Credentials ----
+.env
+credentials.json
+config.json
+token.json
+
+# ---- Raspberry Pi specific ----
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.deb
+*.zip
+*.tar
+*.tar.gz
+*.img
+*.iso
